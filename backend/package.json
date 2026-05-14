@@ -1,0 +1,24 @@
+{
+    "name": "ai-team-coordinator-backend",
+    "version": "0.1.0",
+    "main": "index.js",
+    "scripts": {
+        "dev": "nodemon index.js",
+        "start": "node index.js"
+    },
+    "dependencies": {
+        "express": "4.18.2",
+        "mongoose": "7.6.1",
+        "cors": "2.8.5",
+        "jsonwebtoken": "9.0.2",
+        "bcryptjs": "2.4.3",
+        "axios": "1.4.0",
+        "express-rate-limit": "6.7.0",
+        "multer": "1.4.5-lts.1",
+        "ws": "8.13.0",
+        "dotenv": "16.3.1"
+    },
+    "devDependencies": {
+        "nodemon": "2.0.22"
+    }
+}
